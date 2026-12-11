@@ -1,0 +1,7 @@
+{
+  "id": "B-param-path",
+  "name": "non-numeric dotted path -> 422",
+  "pass": true,
+  "detail": "",
+  "elapsed_s": 4.07
+}

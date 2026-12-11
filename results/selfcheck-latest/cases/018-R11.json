@@ -1,0 +1,7 @@
+{
+  "id": "R11",
+  "name": "bad field number in registration -> 422",
+  "pass": true,
+  "detail": "b'{\"ok\":false,\"error\":{\"code\":\"bad_field_number\",\"reason\":\"bad_field_number\",\"message\":\"\\xe5\\x9d\\x8f\\xe5\\xad\\x97\\xe6\\xae\\xb5\\xe5\\x8f\\xb7\\xef\\xbc\\x9a\\xe5\\xad\\x97\\xe6\\xae\\xb5\\xe5\\x8f\\xb7 0 \\xe8\\xb6\\x85\\xe5\\x87\\xba 1..536870911\"},\"reason\":\"bad_field_number\",\"code\":\"bad_field_number\",\"detail\":\"\\xe5'",
+  "elapsed_s": 0.37
+}

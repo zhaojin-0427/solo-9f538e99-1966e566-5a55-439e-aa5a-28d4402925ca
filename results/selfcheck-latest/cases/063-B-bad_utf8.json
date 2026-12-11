@@ -1,0 +1,7 @@
+{
+  "id": "B-bad_utf8",
+  "name": "bad sample bad_utf8 -> 422 bad_utf8",
+  "pass": true,
+  "detail": "status=422 reason=bad_utf8 body={\"ok\":false,\"error\":{\"code\":\"bad_utf8\",\"reason\":\"bad_utf8\",\"message\":\"坏 UTF-8：已登记字符串字段 3 的字节不是合法 UTF-8\",\"offset\":3,\"record_index\":0,\"path\":\"3\",\"length\":2},\"reason\":\"bad_utf8\",\"code\":\"bad_utf8\",\"detail\":\"坏 UTF-8：已登记字符串字段 3 的字节不是合法 UTF-8\",\"me",
+  "elapsed_s": 4.06
+}

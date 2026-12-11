@@ -1,0 +1,7 @@
+{
+  "id": "T02",
+  "name": "register scalar field 1:int on trace",
+  "pass": true,
+  "detail": "",
+  "elapsed_s": 0.38
+}

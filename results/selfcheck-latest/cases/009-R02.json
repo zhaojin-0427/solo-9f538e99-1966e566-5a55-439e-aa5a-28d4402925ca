@@ -1,0 +1,7 @@
+{
+  "id": "R02",
+  "name": "duplicate channel -> 409",
+  "pass": true,
+  "detail": "status=409 reason=channel_exists",
+  "elapsed_s": 0.36
+}

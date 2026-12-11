@@ -1,0 +1,7 @@
+{
+  "id": "B-trailing_bytes",
+  "name": "bad sample trailing_bytes -> 422 trailing_bytes",
+  "pass": true,
+  "detail": "status=422 reason=trailing_bytes body={\"ok\":false,\"error\":{\"code\":\"trailing_bytes\",\"reason\":\"trailing_bytes\",\"message\":\"余尾：声明区域结束后仍有 5 个多余字节（开头 deadbeef00）\",\"trailing_bytes\":5,\"trailing_prefix\":\"deadbeef00\"},\"reason\":\"trailing_bytes\",\"code\":\"trailing_bytes\",\"detail\":\"余尾：声明区域结束后",
+  "elapsed_s": 3.96
+}

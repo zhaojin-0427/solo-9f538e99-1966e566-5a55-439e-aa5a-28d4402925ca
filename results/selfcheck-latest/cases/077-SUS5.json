@@ -1,0 +1,7 @@
+{
+  "id": "SUS5",
+  "name": "rewrite coexistence peak estimate <= 24 MiB",
+  "pass": true,
+  "detail": "estimate=19149923 (18.26 MiB)",
+  "elapsed_s": 5.32
+}

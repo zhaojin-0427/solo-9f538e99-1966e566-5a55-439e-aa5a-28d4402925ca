@@ -1,0 +1,7 @@
+{
+  "id": "B-out_of_parent_bounds",
+  "name": "bad sample out_of_parent_bounds -> 422 out_of_parent_bounds",
+  "pass": true,
+  "detail": "status=422 reason=out_of_parent_bounds body={\"ok\":false,\"error\":{\"code\":\"out_of_parent_bounds\",\"reason\":\"out_of_parent_bounds\",\"message\":\"越父界：字段 1 声明长度 50 超出其父消息边界（父消息结束于 5，字段结束于 53）\",\"offset\":1,\"record_index\":0,\"field_number\":1,\"declared_length\":50,\"parent_end\":5,\"value_end\":53},\"re",
+  "elapsed_s": 4.04
+}

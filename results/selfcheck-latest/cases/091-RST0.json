@@ -1,0 +1,7 @@
+{
+  "id": "RST0",
+  "name": "server restarted and healthy",
+  "pass": true,
+  "detail": "old_pid=1118 new_pid=1203",
+  "elapsed_s": 8.58
+}

@@ -1,0 +1,932 @@
+{
+  "ok": true,
+  "passed": 95,
+  "failed": 0,
+  "total": 95,
+  "mode": "spawn",
+  "base_url": "http://127.0.0.1:47301",
+  "out_dir": "/tmp/solo-check-final",
+  "duration_s": 10.4,
+  "samples": {
+    "records": 100000,
+    "corpus_bytes": 15866413,
+    "arc_bytes": 15866423,
+    "blob_bytes": 12582912,
+    "blob_entropy": 7.9998,
+    "corpus_sha256": "ac6cb73f51dba8f9088ba3e92bb01619fd8815f47c5ca44ce0f8e54d634f9e6e",
+    "blob_sha256": "7e81bfb5d89830c44013cd921e9d06a31b1b35e812de7076aeaa9965b67f04d1"
+  },
+  "resource": {
+    "status": {
+      "ok": true,
+      "service": "solo-archive",
+      "format": "solo-arc/1",
+      "version": "1.0.0",
+      "pid": 1118,
+      "ppid": 1117,
+      "started_at": "2026-12-11T01:44:35Z",
+      "uptime_seconds": 6.84,
+      "rss_bytes": 44388352,
+      "rss_mib": 42.33,
+      "rss_peak_bytes": 72609792,
+      "rss_peak_mib": 69.25,
+      "channels": 3,
+      "records": 100003,
+      "data_dir": "/tmp/solo-check-final/data",
+      "storage_bytes": 3294782,
+      "storage_mib": 3.142,
+      "allocated_blocks_bytes": 3305472,
+      "volume_total_bytes": 499694788608,
+      "volume_free_bytes": 168012619776
+    },
+    "monitor": {
+      "peak_total_bytes": 31733510,
+      "peak_trace_bytes": 19149923,
+      "peak_rss_bytes": 56590336,
+      "phase_peak_total_bytes": 19161205,
+      "phase_peak_trace_bytes": 19149923,
+      "phase_peak_rss_bytes": 44392448,
+      "samples": [
+        {
+          "t": 0.34,
+          "total_bytes": 76,
+          "trace_bytes": 0,
+          "rss_bytes": 25460736
+        },
+        {
+          "t": 0.85,
+          "total_bytes": 15866870,
+          "trace_bytes": 15866423,
+          "rss_bytes": 25071616
+        },
+        {
+          "t": 1.36,
+          "total_bytes": 15866870,
+          "trace_bytes": 15866423,
+          "rss_bytes": 25067520
+        },
+        {
+          "t": 1.86,
+          "total_bytes": 31733510,
+          "trace_bytes": 15866423,
+          "rss_bytes": 40808448
+        },
+        {
+          "t": 2.38,
+          "total_bytes": 31466667,
+          "trace_bytes": 15866423,
+          "rss_bytes": 40812544
+        },
+        {
+          "t": 2.89,
+          "total_bytes": 15866870,
+          "trace_bytes": 15866423,
+          "rss_bytes": 56586240
+        },
+        {
+          "t": 3.41,
+          "total_bytes": 15866870,
+          "trace_bytes": 15866423,
+          "rss_bytes": 56586240
+        },
+        {
+          "t": 3.93,
+          "total_bytes": 15867082,
+          "trace_bytes": 15866423,
+          "rss_bytes": 56590336
+        },
+        {
+          "t": 4.43,
+          "total_bytes": 15877322,
+          "trace_bytes": 15866423,
+          "rss_bytes": 41041920
+        },
+        {
+          "t": 4.93,
+          "total_bytes": 15877705,
+          "trace_bytes": 15866423,
+          "rss_bytes": 42786816
+        },
+        {
+          "t": 5.47,
+          "total_bytes": 3294782,
+          "trace_bytes": 3283500,
+          "rss_bytes": 44380160
+        },
+        {
+          "t": 5.97,
+          "total_bytes": 3294782,
+          "trace_bytes": 3283500,
+          "rss_bytes": 44380160
+        },
+        {
+          "t": 6.47,
+          "total_bytes": 3294782,
+          "trace_bytes": 3283500,
+          "rss_bytes": 44380160
+        },
+        {
+          "t": 6.99,
+          "total_bytes": 3294782,
+          "trace_bytes": 3283500,
+          "rss_bytes": 44380160
+        }
+      ]
+    },
+    "erase": {
+      "channel": "trace",
+      "path": "2.9",
+      "records_scanned": 100000,
+      "records_changed": 1,
+      "bytes_before": 15866423,
+      "bytes_after": 3283500,
+      "coexist_peak_estimate": 19149923,
+      "storage_bytes": 3283500,
+      "package_id": "PKG-92C9D24285724266"
+    },
+    "thresholds_mib": {
+      "peak_volume": 24,
+      "after_close": 5,
+      "rss": 80,
+      "decompress_cap": 16
+    }
+  },
+  "bad_cases": [
+    {
+      "name": "bad_magic",
+      "status": 422,
+      "reason": "bad_magic",
+      "ok": true,
+      "keyword": "魔数"
+    },
+    {
+      "name": "truncated_frame_length",
+      "status": 422,
+      "reason": "truncated",
+      "ok": true,
+      "keyword": "截断"
+    },
+    {
+      "name": "truncated_varint_prefix",
+      "status": 422,
+      "reason": "truncated",
+      "ok": true,
+      "keyword": "截断"
+    },
+    {
+      "name": "trailing_bytes",
+      "status": 422,
+      "reason": "trailing_bytes",
+      "ok": true,
+      "keyword": "余尾"
+    },
+    {
+      "name": "decompression_limit",
+      "status": 422,
+      "reason": "decompression_limit",
+      "ok": true,
+      "keyword": "解压超限"
+    },
+    {
+      "name": "varint_overflow_frame",
+      "status": 422,
+      "reason": "varint_overflow",
+      "ok": true,
+      "keyword": "64 位"
+    },
+    {
+      "name": "varint_overflow_tag",
+      "status": 422,
+      "reason": "varint_overflow",
+      "ok": true,
+      "keyword": "64 位"
+    },
+    {
+      "name": "bad_field_number_zero",
+      "status": 422,
+      "reason": "bad_field_number",
+      "ok": true,
+      "keyword": "字段号"
+    },
+    {
+      "name": "bad_field_number_too_large",
+      "status": 422,
+      "reason": "bad_field_number",
+      "ok": true,
+      "keyword": "字段号"
+    },
+    {
+      "name": "bad_wire_type_group3",
+      "status": 422,
+      "reason": "bad_wire_type",
+      "ok": true,
+      "keyword": "线型"
+    },
+    {
+      "name": "bad_wire_type_6",
+      "status": 422,
+      "reason": "bad_wire_type",
+      "ok": true,
+      "keyword": "线型"
+    },
+    {
+      "name": "wire_type_mismatch_int",
+      "status": 422,
+      "reason": "wire_type_mismatch",
+      "ok": true,
+      "keyword": "失配"
+    },
+    {
+      "name": "out_of_parent_bounds",
+      "status": 422,
+      "reason": "out_of_parent_bounds",
+      "ok": true,
+      "keyword": "父界"
+    },
+    {
+      "name": "depth_exceeded_17",
+      "status": 422,
+      "reason": "depth_exceeded",
+      "ok": true,
+      "keyword": "16 层"
+    },
+    {
+      "name": "bad_utf8",
+      "status": 422,
+      "reason": "bad_utf8",
+      "ok": true,
+      "keyword": "UTF-8"
+    }
+  ],
+  "restart_verified": true,
+  "checks": [
+    {
+      "id": "S00",
+      "name": "12MiB 2.9 样本为高熵（Shannon>7.99 bit/byte）",
+      "pass": true,
+      "detail": "entropy=7.9998",
+      "elapsed_s": 0.09
+    },
+    {
+      "id": "S01",
+      "name": "server spawned and /api/health OK",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.34
+    },
+    {
+      "id": "S02",
+      "name": "status exposes PID / RSS / 卷占",
+      "pass": true,
+      "detail": "{\"pid\": 1118, \"rss_mib\": 24.3, \"rss_peak_mib\": 24.3, \"storage_bytes\": 76, \"storage_mib\": 0.0, \"channels\": 0, \"records\": 0}",
+      "elapsed_s": 0.35
+    },
+    {
+      "id": "S03",
+      "name": "status PID matches spawned process",
+      "pass": true,
+      "detail": "status pid=1118 proc pid=1118",
+      "elapsed_s": 0.35
+    },
+    {
+      "id": "S04",
+      "name": "/api/pid returns same PID",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.35
+    },
+    {
+      "id": "S05",
+      "name": "GET / serves API catalog HTML",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.35
+    },
+    {
+      "id": "S06",
+      "name": "api/v1 prefix alias works",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.35
+    },
+    {
+      "id": "R01",
+      "name": "create channel meta",
+      "pass": true,
+      "detail": "status=200 body=b'{\"ok\":true,\"channel\":\"meta\",\"package_id\":\"PKG-FC76D3D314DC4CAF\",\"created_at\":\"2026-12-11T01:44:35Z\",\"pid\":1118}'",
+      "elapsed_s": 0.36
+    },
+    {
+      "id": "R02",
+      "name": "duplicate channel -> 409",
+      "pass": true,
+      "detail": "status=409 reason=channel_exists",
+      "elapsed_s": 0.36
+    },
+    {
+      "id": "R03",
+      "name": "register int/string/bytes/message + nested child",
+      "pass": true,
+      "detail": "status=200 paths=['1', '2', '3', '4', '4.5']",
+      "elapsed_s": 0.36
+    },
+    {
+      "id": "R04",
+      "name": "schema GET reports canonical types",
+      "pass": true,
+      "detail": "{\"1\": \"int\", \"2\": \"string\", \"3\": \"bytes\", \"4\": \"message\", \"4.5\": \"string\"}",
+      "elapsed_s": 0.36
+    },
+    {
+      "id": "R05",
+      "name": "identical re-registration is idempotent 200",
+      "pass": true,
+      "detail": "status=200 body=b'{\"ok\":true,\"channel\":\"meta\",\"added\":[],\"unchanged\":[\"1\",\"2\",\"3\",\"4\"],\"paths\":[\"1\",\"2\",\"3\",\"4\",\"4.5\"],\"schema\":[{\"number\":1,\"path\":\"1\",\"name\":\"id\",\"type\":\"int\",\"type_cn\":\"\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\"},{\"number\":2,\"path\":\"2\",\"name\":\"title\",\"type\":\"string\",\"type_cn\":\"UTF-8 \\xe4\\xb8\\xb2\"},{\"number\":3,\"path\":\"3\",\"name\":\"raw\",\"type\":\"'",
+      "elapsed_s": 0.36
+    },
+    {
+      "id": "R06",
+      "name": "改旧号（int->string）-> 409 field_number_conflict",
+      "pass": true,
+      "detail": "status=409 body=b'{\"ok\":false,\"error\":{\"code\":\"field_number_conflict\",\"reason\":\"field_number_conflict\",\"message\":\"\\xe5\\xad\\x97\\xe6\\xae\\xb5\\xe8\\xb7\\xaf\\xe5\\xbe\\x84 1 \\xe5\\xb7\\xb2\\xe7\\x99\\xbb\\xe8\\xae\\xb0\\xe4\\xb8\\xba\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\\xef\\xbc\\x8c\\xe4\\xb8\\x8d\\xe8\\x83\\xbd\\xe6\\x94\\xb9\\xe6\\x97\\xa7\\xe5\\x8f\\xb7\\xe9\\x87\\x8d\\xe7\\x99\\xbb\\xe4\\xb8\\xbaUTF-8 \\xe4\\xb8\\xb2\\xef\\xbc\\x88\\xe6\\x94\\xb9\\xe6\\x97\\xa7\\xe5\\x8f\\xb7\\xe5\\x86\\xb2\\xe7\\xaa\\x81\\xef\\xbc\\x89\",\"path\":\"1\",\"existing_type\":\"int\",\"incoming_type\":\"string\"},\"reason\":\"field_number_conflict\",\"code\":\"field_number_conflict\",\"detail\":\"\\xe5\\xad\\x97\\xe6\\xae\\xb5\\xe8\\xb7\\xaf\\xe5\\xbe\\x84 1 \\xe5\\xb7\\xb2\\xe7\\x99\\xbb\\xe8\\xae\\xb0\\xe4\\xb8\\xba\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\\xef\\xbc\\x8c\\xe4\\xb8\\x8d\\xe8\\x83\\xbd\\xe6\\x94\\xb9\\xe6\\x97\\xa7\\xe5\\x8f\\xb7\\xe9\\x87\\x8d\\xe7\\x99\\xbb\\xe4\\xb8\\xbaUTF-8 \\xe4\\xb8\\xb2\\xef\\xbc\\x88\\xe6\\x94\\xb9\\xe6\\x97\\xa7\\xe5'",
+      "elapsed_s": 0.37
+    },
+    {
+      "id": "R07",
+      "name": "conflict leaves original type intact",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.37
+    },
+    {
+      "id": "R08",
+      "name": "unknown channel schema -> 404",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.37
+    },
+    {
+      "id": "R09",
+      "name": "erase on unknown channel -> 404",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.37
+    },
+    {
+      "id": "R10",
+      "name": "filter on unknown channel -> 404",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.37
+    },
+    {
+      "id": "R11",
+      "name": "bad field number in registration -> 422",
+      "pass": true,
+      "detail": "b'{\"ok\":false,\"error\":{\"code\":\"bad_field_number\",\"reason\":\"bad_field_number\",\"message\":\"\\xe5\\x9d\\x8f\\xe5\\xad\\x97\\xe6\\xae\\xb5\\xe5\\x8f\\xb7\\xef\\xbc\\x9a\\xe5\\xad\\x97\\xe6\\xae\\xb5\\xe5\\x8f\\xb7 0 \\xe8\\xb6\\x85\\xe5\\x87\\xba 1..536870911\"},\"reason\":\"bad_field_number\",\"code\":\"bad_field_number\",\"detail\":\"\\xe5'",
+      "elapsed_s": 0.37
+    },
+    {
+      "id": "R12",
+      "name": "unknown field type -> 422 with reason",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.38
+    },
+    {
+      "id": "R13",
+      "name": "delete channel meta -> 200",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.38
+    },
+    {
+      "id": "R14",
+      "name": "deleted channel is gone (404)",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.38
+    },
+    {
+      "id": "R15",
+      "name": "deleted channel file removed from volume",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.38
+    },
+    {
+      "id": "T01",
+      "name": "create channel trace",
+      "pass": true,
+      "detail": "status=200 b'{\"ok\":true,\"channel\":\"trace\",\"package_id\":\"PKG-92C9D24285724266\",\"created_at\":\"2026-12-11T01:44:35Z\",\"pid\":1118}'",
+      "elapsed_s": 0.38
+    },
+    {
+      "id": "T02",
+      "name": "register scalar field 1:int on trace",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 0.38
+    },
+    {
+      "id": "T03",
+      "name": "import 100k-record corpus with unknowns + 12MiB 2.9",
+      "pass": true,
+      "detail": "status=200 dt=0.4s body=b'{\"ok\":true,\"channel\":\"trace\",\"records_imported\":100000,\"frames\":100000,\"package_existed\":false,\"storage_bytes\":15866423,\"package_id\":\"PKG-92C9D24285724266\",\"compressed_input\":false,\"pid\":1118}'",
+      "elapsed_s": 0.78
+    },
+    {
+      "id": "T04",
+      "name": "raw export byte-identical to imported varint stream",
+      "pass": true,
+      "detail": "status=200 len=15866413 expected=15866413",
+      "elapsed_s": 0.84
+    },
+    {
+      "id": "T05",
+      "name": "default package export byte-identical to delivered .arc",
+      "pass": true,
+      "detail": "status=200 len=15866423 arc=15866423",
+      "elapsed_s": 0.9
+    },
+    {
+      "id": "T06",
+      "name": "independent parser counts 100000 frames (old export)",
+      "pass": true,
+      "detail": "frames=100000",
+      "elapsed_s": 0.97
+    },
+    {
+      "id": "T07",
+      "name": "old export contains exact 12MiB high-entropy 2.9",
+      "pass": true,
+      "detail": "found=12582912",
+      "elapsed_s": 0.99
+    },
+    {
+      "id": "T08",
+      "name": "all 100k unknown field 9999 markers preserved (old)",
+      "pass": true,
+      "detail": "first mismatch at record -1",
+      "elapsed_s": 1.39
+    },
+    {
+      "id": "T09",
+      "name": "channel usage reports package bytes + PID",
+      "pass": true,
+      "detail": "{\"ok\": true, \"channel\": \"trace\", \"pid\": 1118, \"process_rss_bytes\": 25071616, \"process_rss_peak_bytes\": 41385984, \"record_count\": 100000, \"data_dir\": \"/tmp/solo-check-final/data\", \"storage_bytes\": 15866870, \"storage_mib\": 15.132, \"allocated_blocks_bytes\": 15872000, \"volume_total_bytes\": 499694788608,",
+      "elapsed_s": 1.39
+    },
+    {
+      "id": "E1-rtraw",
+      "name": "import raw stream into empty DB",
+      "pass": true,
+      "detail": "status=200 b'{\"ok\":true,\"channel\":\"rtraw\",\"records_imported\":100000,\"frames\":100000,\"package_existed\":false,\"storage_bytes\":15866423,\"package_id\":\"PKG-55F03860B81F4978\",\"compressed_input\":false,\"pid\":1118}'",
+      "elapsed_s": 1.82
+    },
+    {
+      "id": "E2-rtraw",
+      "name": "empty-DB round-trip identical (raw stream into empty DB)",
+      "pass": true,
+      "detail": "status=200 out=15866413 expected_sha=ac6cb73f51db",
+      "elapsed_s": 1.88
+    },
+    {
+      "id": "E3-rtraw",
+      "name": "cleanup delete rtraw",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 1.88
+    },
+    {
+      "id": "E1-rtpkg",
+      "name": "import package into empty DB",
+      "pass": true,
+      "detail": "status=200 b'{\"ok\":true,\"channel\":\"rtpkg\",\"records_imported\":100000,\"frames\":100000,\"package_existed\":false,\"storage_bytes\":15866423,\"package_id\":\"PKG-4629B750B0F141F5\",\"compressed_input\":false,\"pid\":1118}'",
+      "elapsed_s": 2.4
+    },
+    {
+      "id": "E2-rtpkg",
+      "name": "empty-DB round-trip identical (package into empty DB)",
+      "pass": true,
+      "detail": "status=200 out=15866423 expected_sha=a5042b2286ab",
+      "elapsed_s": 2.44
+    },
+    {
+      "id": "E3-rtpkg",
+      "name": "cleanup delete rtpkg",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 2.45
+    },
+    {
+      "id": "E4",
+      "name": "round-trip channel files reclaimed",
+      "pass": true,
+      "detail": "leftover=[]",
+      "elapsed_s": 2.45
+    },
+    {
+      "id": "F01",
+      "name": "filter f1 eq 12345 -> exactly record index 12345",
+      "pass": true,
+      "detail": "{\"ok\": true, \"channel\": \"trace\", \"path\": \"1\", \"type\": \"int\", \"op\": \"eq\", \"value\": \"12345\", \"limit\": 100, \"count\": 1, \"truncated\": false, \"matches\": [{\"index\": 12345, \"value\": 12345}], \"pid\": 1118, \"storage_bytes\": 15866423}",
+      "elapsed_s": 2.8
+    },
+    {
+      "id": "F02",
+      "name": "filter locates special record 77777",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.18
+    },
+    {
+      "id": "F03",
+      "name": "range filter gt 99990 -> indices 99991..99999",
+      "pass": true,
+      "detail": "[99991, 99992, 99993, 99994, 99995]",
+      "elapsed_s": 3.55
+    },
+    {
+      "id": "F04",
+      "name": "POST JSON filter works",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.92
+    },
+    {
+      "id": "F05",
+      "name": "last-value fixture imported (2 records, duplicate f1)",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.94
+    },
+    {
+      "id": "F06",
+      "name": "duplicate scalar takes LAST value (9 -> record 0)",
+      "pass": true,
+      "detail": "{\"ok\": true, \"channel\": \"lastv\", \"path\": \"1\", \"type\": \"int\", \"op\": \"eq\", \"value\": \"9\", \"limit\": 100, \"count\": 1, \"truncated\": false, \"matches\": [{\"index\": 0, \"value\": 9}], \"pid\": 1118, \"storage_bytes\": 18}",
+      "elapsed_s": 3.94
+    },
+    {
+      "id": "F07",
+      "name": "last-value semantics: value 1 only matches record 1",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.95
+    },
+    {
+      "id": "F08",
+      "name": "filter by unregistered path -> 404",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.95
+    },
+    {
+      "id": "F09",
+      "name": "non-integer filter value -> 422",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.95
+    },
+    {
+      "id": "F10",
+      "name": "bad operator -> 422",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 3.95
+    },
+    {
+      "id": "B-bad_magic",
+      "name": "bad sample bad_magic -> 422 bad_magic",
+      "pass": true,
+      "detail": "status=422 reason=bad_magic body={\"ok\":false,\"error\":{\"code\":\"bad_magic\",\"reason\":\"bad_magic\",\"message\":\"魔数校验错：期望 b'SOLOARC1'（8 字节），实际开头为 b'BADMAGIC'\",\"expected_magic\":\"534f4c4f41524331\",\"actual_prefix\":\"4241444d41474943\"},\"reason\":\"bad_magic\",\"code\":\"bad_magic\",\"detail\":\"",
+      "elapsed_s": 3.96
+    },
+    {
+      "id": "B-truncated_frame_length",
+      "name": "bad sample truncated_frame_length -> 422 truncated",
+      "pass": true,
+      "detail": "status=422 reason=truncated body={\"ok\":false,\"error\":{\"code\":\"truncated\",\"reason\":\"truncated\",\"message\":\"截断：第 0 条记录声明长度 100 字节，但流中只剩 2 字节（越出流末尾）\",\"record_index\":0,\"offset\":0,\"declared_length\":100,\"available\":2},\"reason\":\"truncated\",\"code\":\"truncated\",\"detail\":\"截断：第 0 条记录声明",
+      "elapsed_s": 3.96
+    },
+    {
+      "id": "B-truncated_varint_prefix",
+      "name": "bad sample truncated_varint_prefix -> 422 truncated",
+      "pass": true,
+      "detail": "status=422 reason=truncated body={\"ok\":false,\"error\":{\"code\":\"truncated\",\"reason\":\"truncated\",\"message\":\"截断：varint 长度前缀在读取完成前结束\",\"offset\":1},\"reason\":\"truncated\",\"code\":\"truncated\",\"detail\":\"截断：varint 长度前缀在读取完成前结束\",\"message\":\"截断：varint 长度前缀在读取完成前结束\",\"pid\":1118}",
+      "elapsed_s": 3.96
+    },
+    {
+      "id": "B-trailing_bytes",
+      "name": "bad sample trailing_bytes -> 422 trailing_bytes",
+      "pass": true,
+      "detail": "status=422 reason=trailing_bytes body={\"ok\":false,\"error\":{\"code\":\"trailing_bytes\",\"reason\":\"trailing_bytes\",\"message\":\"余尾：声明区域结束后仍有 5 个多余字节（开头 deadbeef00）\",\"trailing_bytes\":5,\"trailing_prefix\":\"deadbeef00\"},\"reason\":\"trailing_bytes\",\"code\":\"trailing_bytes\",\"detail\":\"余尾：声明区域结束后",
+      "elapsed_s": 3.96
+    },
+    {
+      "id": "B-decompression_limit",
+      "name": "bad sample decompression_limit -> 422 decompression_limit",
+      "pass": true,
+      "detail": "status=422 reason=decompression_limit body={\"ok\":false,\"error\":{\"code\":\"decompression_limit\",\"reason\":\"decompression_limit\",\"message\":\"解压超限：解压后数据超过上限 16777216 字节（约 16 MiB），已拒绝该流\",\"limit_bytes\":16777216},\"reason\":\"decompression_limit\",\"code\":\"decompression_limit\",\"detail\":\"解压超限：解压后数据",
+      "elapsed_s": 4.03
+    },
+    {
+      "id": "B-varint_overflow_frame",
+      "name": "bad sample varint_overflow_frame -> 422 varint_overflow",
+      "pass": true,
+      "detail": "status=422 reason=varint_overflow body={\"ok\":false,\"error\":{\"code\":\"varint_overflow\",\"reason\":\"varint_overflow\",\"message\":\"超 64 位 varint：第 10 字节仍带续位（需要第 11 字节）\",\"offset\":9},\"reason\":\"varint_overflow\",\"code\":\"varint_overflow\",\"detail\":\"超 64 位 varint：第 10 字节仍带续位（需要第 11 字节）\",\"messa",
+      "elapsed_s": 4.03
+    },
+    {
+      "id": "B-varint_overflow_tag",
+      "name": "bad sample varint_overflow_tag -> 422 varint_overflow",
+      "pass": true,
+      "detail": "status=422 reason=varint_overflow body={\"ok\":false,\"error\":{\"code\":\"varint_overflow\",\"reason\":\"varint_overflow\",\"message\":\"超 64 位 varint：第 10 字节仍带续位（需要第 11 字节）\",\"offset\":10},\"reason\":\"varint_overflow\",\"code\":\"varint_overflow\",\"detail\":\"超 64 位 varint：第 10 字节仍带续位（需要第 11 字节）\",\"mess",
+      "elapsed_s": 4.03
+    },
+    {
+      "id": "B-bad_field_number_zero",
+      "name": "bad sample bad_field_number_zero -> 422 bad_field_number",
+      "pass": true,
+      "detail": "status=422 reason=bad_field_number body={\"ok\":false,\"error\":{\"code\":\"bad_field_number\",\"reason\":\"bad_field_number\",\"message\":\"坏字段号：字段号 0 不在 1..536870911 范围内\",\"offset\":1,\"record_index\":0,\"field_number\":0},\"reason\":\"bad_field_number\",\"code\":\"bad_field_number\",\"detail\":\"坏字段号：字段号 0 不",
+      "elapsed_s": 4.04
+    },
+    {
+      "id": "B-bad_field_number_too_large",
+      "name": "bad sample bad_field_number_too_large -> 422 bad_field_number",
+      "pass": true,
+      "detail": "status=422 reason=bad_field_number body={\"ok\":false,\"error\":{\"code\":\"bad_field_number\",\"reason\":\"bad_field_number\",\"message\":\"坏字段号：字段号 536870912 不在 1..536870911 范围内\",\"offset\":1,\"record_index\":0,\"field_number\":536870912},\"reason\":\"bad_field_number\",\"code\":\"bad_field_number\",\"detai",
+      "elapsed_s": 4.04
+    },
+    {
+      "id": "B-bad_wire_type_group3",
+      "name": "bad sample bad_wire_type_group3 -> 422 bad_wire_type",
+      "pass": true,
+      "detail": "status=422 reason=bad_wire_type body={\"ok\":false,\"error\":{\"code\":\"bad_wire_type\",\"reason\":\"bad_wire_type\",\"message\":\"非法线型：字段 1 的 wire type=3，只允许 0(varint)/1(fixed64)/2(length-delimited)/5(fixed32)\",\"offset\":1,\"record_index\":0,\"field_number\":1,\"wire_type\":3},\"reason\":\"bad_wire_",
+      "elapsed_s": 4.04
+    },
+    {
+      "id": "B-bad_wire_type_6",
+      "name": "bad sample bad_wire_type_6 -> 422 bad_wire_type",
+      "pass": true,
+      "detail": "status=422 reason=bad_wire_type body={\"ok\":false,\"error\":{\"code\":\"bad_wire_type\",\"reason\":\"bad_wire_type\",\"message\":\"非法线型：字段 1 的 wire type=6，只允许 0(varint)/1(fixed64)/2(length-delimited)/5(fixed32)\",\"offset\":1,\"record_index\":0,\"field_number\":1,\"wire_type\":6},\"reason\":\"bad_wire_",
+      "elapsed_s": 4.04
+    },
+    {
+      "id": "B-wire_type_mismatch_int",
+      "name": "bad sample wire_type_mismatch_int -> 422 wire_type_mismatch",
+      "pass": true,
+      "detail": "status=422 reason=wire_type_mismatch body={\"ok\":false,\"error\":{\"code\":\"wire_type_mismatch\",\"reason\":\"wire_type_mismatch\",\"message\":\"线型失配：已登记整型字段 1 应为 wire=0 varint，实际收到 wire=2 length-delimited\",\"offset\":1,\"record_index\":0,\"path\":\"1\",\"expected_wire\":0,\"actual_wire\":2},\"reason\":\"wire",
+      "elapsed_s": 4.04
+    },
+    {
+      "id": "B-out_of_parent_bounds",
+      "name": "bad sample out_of_parent_bounds -> 422 out_of_parent_bounds",
+      "pass": true,
+      "detail": "status=422 reason=out_of_parent_bounds body={\"ok\":false,\"error\":{\"code\":\"out_of_parent_bounds\",\"reason\":\"out_of_parent_bounds\",\"message\":\"越父界：字段 1 声明长度 50 超出其父消息边界（父消息结束于 5，字段结束于 53）\",\"offset\":1,\"record_index\":0,\"field_number\":1,\"declared_length\":50,\"parent_end\":5,\"value_end\":53},\"re",
+      "elapsed_s": 4.04
+    },
+    {
+      "id": "B-depth_exceeded_17",
+      "name": "bad sample depth_exceeded_17 -> 422 depth_exceeded",
+      "pass": true,
+      "detail": "status=422 reason=depth_exceeded body={\"ok\":false,\"error\":{\"code\":\"depth_exceeded\",\"reason\":\"depth_exceeded\",\"message\":\"嵌套超过 16 层：沿已登记子消息路径到达第 17 层\",\"offset\":35,\"record_index\":0,\"path\":\"1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1\",\"depth\":17,\"max_depth\":16},\"reason\":\"depth_exceeded\",\"cod",
+      "elapsed_s": 4.05
+    },
+    {
+      "id": "B-bad_utf8",
+      "name": "bad sample bad_utf8 -> 422 bad_utf8",
+      "pass": true,
+      "detail": "status=422 reason=bad_utf8 body={\"ok\":false,\"error\":{\"code\":\"bad_utf8\",\"reason\":\"bad_utf8\",\"message\":\"坏 UTF-8：已登记字符串字段 3 的字节不是合法 UTF-8\",\"offset\":3,\"record_index\":0,\"path\":\"3\",\"length\":2},\"reason\":\"bad_utf8\",\"code\":\"bad_utf8\",\"detail\":\"坏 UTF-8：已登记字符串字段 3 的字节不是合法 UTF-8\",\"me",
+      "elapsed_s": 4.06
+    },
+    {
+      "id": "B-depth16",
+      "name": "16 nesting levels accepted",
+      "pass": true,
+      "detail": "status=200 b'{\"ok\":true,\"channel\":\"badlab\",\"records_imported\":1,\"frames\":1,\"package_existed\":false,\"storage_bytes\":46,\"package_id\":\"PKG-CF421BDCFD0A4395\",\"compressed_input\":false,\"pid\":1118}'",
+      "elapsed_s": 4.06
+    },
+    {
+      "id": "B-param-json",
+      "name": "malformed JSON body -> 422",
+      "pass": true,
+      "detail": "status=422 b'{\"ok\":false,\"error\":{\"code\":\"bad_params\",\"reason\":\"bad_params\",\"message\":\"\\xe5\\x9d\\x8f\\xe5\\x8f\\x82\\xef\\xbc\\x9aJSON \\xe8\\xa7\\xa3\\xe6\\x9e\\x90\\xe5\\xa4\\xb1\\xe8\\xb4\\xa5\\xef\\xbc\\x9aExpecting property name enclosed in double quotes: line 1'",
+      "elapsed_s": 4.07
+    },
+    {
+      "id": "B-param-path",
+      "name": "non-numeric dotted path -> 422",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 4.07
+    },
+    {
+      "id": "B-param-empty",
+      "name": "erase without path -> 422",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 4.07
+    },
+    {
+      "id": "B-unknown-path",
+      "name": "erase unregistered 2.9 -> 404",
+      "pass": true,
+      "detail": "status=404 b'{\"ok\":false,\"error\":{\"code\":\"not_found\",\"reason\":\"not_found\",\"message\":\"\\xe6\\x9c\\xaa\\xe7\\x9f\\xa5\\xe5\\xb7\\xb2\\xe7\\x99\\xbb\\xe8\\xae\\xb0\\xe7\\x82\\xb9\\xe5\\x8f\\xb7\\xe8\\xb7\\xaf\\xe5\\xbe\\x84 \\'2.9\\'\\xef\\xbc\\x9a\\xe5\\x8f\\xaa\\xe8\\x83\\xbd\\xe6\\x8a\\xb9\\xe9\\x99\\xa4\\xe6\\x8c\\x89\\xe9\\x80\\x9a\\xe9\\x81\\x93\\xe7\\x99\\xbb\\xe8\\xae\\xb0\\xe8\\xbf\\x87\\xe7\\x9a\\x84\\xe8\\xb7\\xaf\\xe5\\xbe\\x84\",\"channel\":\"trace\",\"path\":\"2.9\"},\"reason\":\"not_found'",
+      "elapsed_s": 4.07
+    },
+    {
+      "id": "B-pid-unchanged",
+      "name": "server PID unchanged after all 422s",
+      "pass": true,
+      "detail": "before=1118 after=1118",
+      "elapsed_s": 4.09
+    },
+    {
+      "id": "B-data-unchanged",
+      "name": "trace export hash + count unchanged after bad samples",
+      "pass": true,
+      "detail": "sha same=True count=100000",
+      "elapsed_s": 4.11
+    },
+    {
+      "id": "B-file-unchanged",
+      "name": "trace archive file bytes unchanged",
+      "pass": true,
+      "detail": "before=15866423 after=15866423",
+      "elapsed_s": 4.11
+    },
+    {
+      "id": "SUS0",
+      "name": "suspended export started with full package length",
+      "pass": true,
+      "detail": "status=200 cl=15866423 first=65536",
+      "elapsed_s": 4.11
+    },
+    {
+      "id": "SUS1",
+      "name": "补登 field 2 as message while export suspended",
+      "pass": true,
+      "detail": "status=200 b'{\"ok\":true,\"channel\":\"trace\",\"added\":[\"2\"],\"unchanged\":[],\"paths\":[\"1\",\"2\"],\"schema\":[{\"number\":1,\"path\":\"1\",\"name\":\"id\",\"type\":\"int\",\"type_cn\":\"\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\"},{\"number\":2,\"path\":\"2\",\"name\":\"trace\",\"type\":\"'",
+      "elapsed_s": 4.51
+    },
+    {
+      "id": "SUS2",
+      "name": "补登 dotted path 2.9 as bytes while export suspended",
+      "pass": true,
+      "detail": "status=200 b'{\"ok\":true,\"channel\":\"trace\",\"added\":[\"2.9\"],\"unchanged\":[],\"paths\":[\"1\",\"2\",\"2.9\"],\"schema\":[{\"number\":1,\"path\":\"1\",\"name\":\"id\",\"type\":\"int\",\"type_cn\":\"\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\"},{\"number\":2,\"path\":\"2\",\"name\":\"trace\",'",
+      "elapsed_s": 4.52
+    },
+    {
+      "id": "SUS3",
+      "name": "persistent erase 2.9 -> 200, scanned 100k changed 1",
+      "pass": true,
+      "detail": "status=200 dt=0.8s info={\"channel\": \"trace\", \"path\": \"2.9\", \"records_scanned\": 100000, \"records_changed\": 1, \"bytes_before\": 15866423, \"bytes_after\": 3283500, \"coexist_peak_estimate\": 19149923, \"storage_bytes\": 3283500, \"package_id\": \"PKG-92C9D24285724266\"}",
+      "elapsed_s": 5.32
+    },
+    {
+      "id": "SUS4",
+      "name": "post-erase package <= 5 MiB",
+      "pass": true,
+      "detail": "bytes_after=3283500 (3.13 MiB)",
+      "elapsed_s": 5.32
+    },
+    {
+      "id": "SUS5",
+      "name": "rewrite coexistence peak estimate <= 24 MiB",
+      "pass": true,
+      "detail": "estimate=19149923 (18.26 MiB)",
+      "elapsed_s": 5.32
+    },
+    {
+      "id": "SUS6",
+      "name": "original suspended stream drained to declared length",
+      "pass": true,
+      "detail": "got=15866423 cl=15866423",
+      "elapsed_s": 5.37
+    },
+    {
+      "id": "SUS7",
+      "name": "原流读完旧版：drained stream is the pre-erase corpus (含 2.9)",
+      "pass": true,
+      "detail": "magic=b'SOLOARC1' region_sha=ac6cb73f51db corpus_sha=ac6cb73f51db",
+      "elapsed_s": 5.4
+    },
+    {
+      "id": "SUS8",
+      "name": "old version stream still carries exact 2.9 blob",
+      "pass": true,
+      "detail": "frames=100000 blob=12582912",
+      "elapsed_s": 5.47
+    },
+    {
+      "id": "SUS9",
+      "name": "old version keeps every unknown field",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 5.93
+    },
+    {
+      "id": "SUS10",
+      "name": "新导无 2.9、留未知项（100k 帧全量校验）",
+      "pass": true,
+      "detail": "status=200 frames=100000 blob_bytes_present=False path2.9=False unknown_bad_i=-1 len=3283490",
+      "elapsed_s": 6.99
+    },
+    {
+      "id": "SUS11",
+      "name": "new raw export within 5 MiB",
+      "pass": true,
+      "detail": "len=3283490 (3.13 MiB)",
+      "elapsed_s": 6.99
+    },
+    {
+      "id": "SUS12",
+      "name": "new package export wraps the new raw stream",
+      "pass": true,
+      "detail": "",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "SUS13",
+      "name": "usage reflects shrunk package",
+      "pass": true,
+      "detail": "{\"ok\": true, \"channel\": \"trace\", \"pid\": 1118, \"process_rss_bytes\": 44388352, \"process_rss_peak_bytes\": 72609792, \"record_count\": 100000, \"data_dir\": \"/tmp/solo-check-final/data\", \"storage_bytes\": 3294782, \"storage_mib\": 3.142, \"allocated_blocks_bytes\": 3305472",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "RES01",
+      "name": "server RSS peak <= 80 MiB (VmHWM)",
+      "pass": true,
+      "detail": "rss_peak=69.2 MiB now=42.3 MiB sampled_peak=54.0",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "RES02",
+      "name": "server RSS current <= 80 MiB",
+      "pass": true,
+      "detail": "rss_now=42.3 MiB",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "RES03",
+      "name": "scenario volume phase peak <= 24 MiB (sampled trace footprint)",
+      "pass": true,
+      "detail": "phase_peak_trace=18.26 MiB phase_peak_total=18.27",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "RES04",
+      "name": "trace volume after stream close <= 5 MiB",
+      "pass": true,
+      "detail": "trace.arc=3283500 (3.13 MiB)",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "RES05",
+      "name": "whole private data dir at rest reasonably small (<= 8 MiB)",
+      "pass": true,
+      "detail": "data_dir=3.14 MiB",
+      "elapsed_s": 7.0
+    },
+    {
+      "id": "RST0",
+      "name": "server restarted and healthy",
+      "pass": true,
+      "detail": "old_pid=1118 new_pid=1203",
+      "elapsed_s": 8.58
+    },
+    {
+      "id": "RST1",
+      "name": "PID changed on restart (new process)",
+      "pass": true,
+      "detail": "1118 -> 1203",
+      "elapsed_s": 8.58
+    },
+    {
+      "id": "RST2",
+      "name": "schema + 100k records persisted across restart",
+      "pass": true,
+      "detail": "status=200 count=100000 paths=['1', '2', '2.9']",
+      "elapsed_s": 8.58
+    },
+    {
+      "id": "RST3",
+      "name": "erasure + unknown fields survive restart",
+      "pass": true,
+      "detail": "frames=100000 blob_absent=True path_gone=True unknown=True len=3283490",
+      "elapsed_s": 9.88
+    },
+    {
+      "id": "RST4",
+      "name": "filter works after restart",
+      "pass": true,
+      "detail": "{\"ok\": true, \"channel\": \"trace\", \"path\": \"1\", \"type\": \"int\", \"op\": \"eq\", \"value\": \"77777\", \"limit\": 100, \"count\": 1, \"truncated\": false, \"matches\": [{\"index\": 77777, \"value\": 77777}], \"pid\": 1203, \"st",
+      "elapsed_s": 10.23
+    }
+  ],
+  "python": "3.11.2",
+  "platform": "linux",
+  "timestamp": "2026-12-11T01:44:45Z"
+}

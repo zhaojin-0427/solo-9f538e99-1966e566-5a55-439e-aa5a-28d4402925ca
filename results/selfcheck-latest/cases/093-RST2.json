@@ -1,0 +1,7 @@
+{
+  "id": "RST2",
+  "name": "schema + 100k records persisted across restart",
+  "pass": true,
+  "detail": "status=200 count=100000 paths=['1', '2', '2.9']",
+  "elapsed_s": 8.58
+}

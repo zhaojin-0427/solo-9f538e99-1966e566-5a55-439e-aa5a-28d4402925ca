@@ -1,0 +1,7 @@
+{
+  "id": "S06",
+  "name": "api/v1 prefix alias works",
+  "pass": true,
+  "detail": "",
+  "elapsed_s": 0.35
+}

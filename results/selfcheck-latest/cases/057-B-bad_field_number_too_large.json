@@ -1,0 +1,7 @@
+{
+  "id": "B-bad_field_number_too_large",
+  "name": "bad sample bad_field_number_too_large -> 422 bad_field_number",
+  "pass": true,
+  "detail": "status=422 reason=bad_field_number body={\"ok\":false,\"error\":{\"code\":\"bad_field_number\",\"reason\":\"bad_field_number\",\"message\":\"坏字段号：字段号 536870912 不在 1..536870911 范围内\",\"offset\":1,\"record_index\":0,\"field_number\":536870912},\"reason\":\"bad_field_number\",\"code\":\"bad_field_number\",\"detai",
+  "elapsed_s": 4.04
+}

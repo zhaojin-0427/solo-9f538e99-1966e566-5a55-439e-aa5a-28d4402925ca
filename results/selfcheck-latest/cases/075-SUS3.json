@@ -1,0 +1,7 @@
+{
+  "id": "SUS3",
+  "name": "persistent erase 2.9 -> 200, scanned 100k changed 1",
+  "pass": true,
+  "detail": "status=200 dt=0.8s info={\"channel\": \"trace\", \"path\": \"2.9\", \"records_scanned\": 100000, \"records_changed\": 1, \"bytes_before\": 15866423, \"bytes_after\": 3283500, \"coexist_peak_estimate\": 19149923, \"storage_bytes\": 3283500, \"package_id\": \"PKG-92C9D24285724266\"}",
+  "elapsed_s": 5.32
+}

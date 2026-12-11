@@ -1,0 +1,7 @@
+{
+  "id": "B-param-empty",
+  "name": "erase without path -> 422",
+  "pass": true,
+  "detail": "",
+  "elapsed_s": 4.07
+}

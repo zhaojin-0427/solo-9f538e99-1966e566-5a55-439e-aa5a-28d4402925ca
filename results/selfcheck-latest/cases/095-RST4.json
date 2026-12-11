@@ -1,0 +1,7 @@
+{
+  "id": "RST4",
+  "name": "filter works after restart",
+  "pass": true,
+  "detail": "{\"ok\": true, \"channel\": \"trace\", \"path\": \"1\", \"type\": \"int\", \"op\": \"eq\", \"value\": \"77777\", \"limit\": 100, \"count\": 1, \"truncated\": false, \"matches\": [{\"index\": 77777, \"value\": 77777}], \"pid\": 1203, \"st",
+  "elapsed_s": 10.23
+}

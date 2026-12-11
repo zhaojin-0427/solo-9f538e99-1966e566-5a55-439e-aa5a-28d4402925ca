@@ -1,0 +1,7 @@
+{
+  "id": "RES01",
+  "name": "server RSS peak <= 80 MiB (VmHWM)",
+  "pass": true,
+  "detail": "rss_peak=69.2 MiB now=42.3 MiB sampled_peak=54.0",
+  "elapsed_s": 7.0
+}

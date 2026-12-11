@@ -1,0 +1,7 @@
+{
+  "id": "R04",
+  "name": "schema GET reports canonical types",
+  "pass": true,
+  "detail": "{\"1\": \"int\", \"2\": \"string\", \"3\": \"bytes\", \"4\": \"message\", \"4.5\": \"string\"}",
+  "elapsed_s": 0.36
+}

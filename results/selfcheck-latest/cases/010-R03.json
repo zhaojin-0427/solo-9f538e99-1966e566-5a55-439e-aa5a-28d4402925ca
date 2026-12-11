@@ -1,0 +1,7 @@
+{
+  "id": "R03",
+  "name": "register int/string/bytes/message + nested child",
+  "pass": true,
+  "detail": "status=200 paths=['1', '2', '3', '4', '4.5']",
+  "elapsed_s": 0.36
+}

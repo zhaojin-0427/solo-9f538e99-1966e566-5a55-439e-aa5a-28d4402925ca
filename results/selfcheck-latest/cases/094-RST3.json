@@ -1,0 +1,7 @@
+{
+  "id": "RST3",
+  "name": "erasure + unknown fields survive restart",
+  "pass": true,
+  "detail": "frames=100000 blob_absent=True path_gone=True unknown=True len=3283490",
+  "elapsed_s": 9.88
+}

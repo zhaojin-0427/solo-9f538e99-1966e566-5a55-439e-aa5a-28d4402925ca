@@ -1,0 +1,7 @@
+{
+  "id": "SUS11",
+  "name": "new raw export within 5 MiB",
+  "pass": true,
+  "detail": "len=3283490 (3.13 MiB)",
+  "elapsed_s": 6.99
+}

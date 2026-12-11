@@ -1,0 +1,7 @@
+{
+  "id": "B-param-json",
+  "name": "malformed JSON body -> 422",
+  "pass": true,
+  "detail": "status=422 b'{\"ok\":false,\"error\":{\"code\":\"bad_params\",\"reason\":\"bad_params\",\"message\":\"\\xe5\\x9d\\x8f\\xe5\\x8f\\x82\\xef\\xbc\\x9aJSON \\xe8\\xa7\\xa3\\xe6\\x9e\\x90\\xe5\\xa4\\xb1\\xe8\\xb4\\xa5\\xef\\xbc\\x9aExpecting property name enclosed in double quotes: line 1'",
+  "elapsed_s": 4.07
+}

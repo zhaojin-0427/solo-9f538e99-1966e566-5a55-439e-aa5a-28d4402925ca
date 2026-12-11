@@ -1,0 +1,7 @@
+{
+  "id": "R05",
+  "name": "identical re-registration is idempotent 200",
+  "pass": true,
+  "detail": "status=200 body=b'{\"ok\":true,\"channel\":\"meta\",\"added\":[],\"unchanged\":[\"1\",\"2\",\"3\",\"4\"],\"paths\":[\"1\",\"2\",\"3\",\"4\",\"4.5\"],\"schema\":[{\"number\":1,\"path\":\"1\",\"name\":\"id\",\"type\":\"int\",\"type_cn\":\"\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\"},{\"number\":2,\"path\":\"2\",\"name\":\"title\",\"type\":\"string\",\"type_cn\":\"UTF-8 \\xe4\\xb8\\xb2\"},{\"number\":3,\"path\":\"3\",\"name\":\"raw\",\"type\":\"'",
+  "elapsed_s": 0.36
+}

@@ -1,0 +1,7 @@
+{
+  "id": "SUS13",
+  "name": "usage reflects shrunk package",
+  "pass": true,
+  "detail": "{\"ok\": true, \"channel\": \"trace\", \"pid\": 1118, \"process_rss_bytes\": 44388352, \"process_rss_peak_bytes\": 72609792, \"record_count\": 100000, \"data_dir\": \"/tmp/solo-check-final/data\", \"storage_bytes\": 3294782, \"storage_mib\": 3.142, \"allocated_blocks_bytes\": 3305472",
+  "elapsed_s": 7.0
+}

@@ -1,0 +1,7 @@
+{
+  "id": "T05",
+  "name": "default package export byte-identical to delivered .arc",
+  "pass": true,
+  "detail": "status=200 len=15866423 arc=15866423",
+  "elapsed_s": 0.9
+}

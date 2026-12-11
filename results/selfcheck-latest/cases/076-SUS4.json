@@ -1,0 +1,7 @@
+{
+  "id": "SUS4",
+  "name": "post-erase package <= 5 MiB",
+  "pass": true,
+  "detail": "bytes_after=3283500 (3.13 MiB)",
+  "elapsed_s": 5.32
+}

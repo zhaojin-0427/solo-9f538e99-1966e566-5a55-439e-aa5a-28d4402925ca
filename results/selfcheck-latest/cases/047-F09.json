@@ -1,0 +1,7 @@
+{
+  "id": "F09",
+  "name": "non-integer filter value -> 422",
+  "pass": true,
+  "detail": "",
+  "elapsed_s": 3.95
+}

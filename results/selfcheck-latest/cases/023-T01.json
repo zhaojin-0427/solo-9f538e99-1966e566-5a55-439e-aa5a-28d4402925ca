@@ -1,0 +1,7 @@
+{
+  "id": "T01",
+  "name": "create channel trace",
+  "pass": true,
+  "detail": "status=200 b'{\"ok\":true,\"channel\":\"trace\",\"package_id\":\"PKG-92C9D24285724266\",\"created_at\":\"2026-12-11T01:44:35Z\",\"pid\":1118}'",
+  "elapsed_s": 0.38
+}

@@ -1,0 +1,43 @@
+# Solo Archive trace-archive service.
+#
+#   docker compose up -d --build
+#   curl http://localhost:8080/api/health
+#
+# The named volume `archive-data` holds the per-channel single-file packages
+# and state.json; data survives container recreation and `docker compose restart`.
+services:
+  archive:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: solo-archive:1.0.0
+    container_name: solo-archive
+    ports:
+      # Primary API port (the contract documented in README.md).
+      - "8080:8080"
+      # Conventional FastAPI/HTTP port as a compatibility alias.
+      - "8000:8000"
+    environment:
+      DATA_DIR: /data
+      HOST: 0.0.0.0
+      PORT: "8080"
+      ALT_PORT: "8000"
+      ARCHIVE_MAX_DECOMPRESSED_MB: "16"
+      MALLOC_ARENA_MAX: "2"
+    volumes:
+      - archive-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8080/api/health', timeout=3).status == 200 else 1)"
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 5s
+
+volumes:
+  archive-data:
+    name: solo-archive-data

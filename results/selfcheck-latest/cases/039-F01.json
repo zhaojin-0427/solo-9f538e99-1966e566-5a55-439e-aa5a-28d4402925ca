@@ -1,0 +1,7 @@
+{
+  "id": "F01",
+  "name": "filter f1 eq 12345 -> exactly record index 12345",
+  "pass": true,
+  "detail": "{\"ok\": true, \"channel\": \"trace\", \"path\": \"1\", \"type\": \"int\", \"op\": \"eq\", \"value\": \"12345\", \"limit\": 100, \"count\": 1, \"truncated\": false, \"matches\": [{\"index\": 12345, \"value\": 12345}], \"pid\": 1118, \"storage_bytes\": 15866423}",
+  "elapsed_s": 2.8
+}

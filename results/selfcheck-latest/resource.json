@@ -1,0 +1,135 @@
+{
+  "status": {
+    "ok": true,
+    "service": "solo-archive",
+    "format": "solo-arc/1",
+    "version": "1.0.0",
+    "pid": 1118,
+    "ppid": 1117,
+    "started_at": "2026-12-11T01:44:35Z",
+    "uptime_seconds": 6.84,
+    "rss_bytes": 44388352,
+    "rss_mib": 42.33,
+    "rss_peak_bytes": 72609792,
+    "rss_peak_mib": 69.25,
+    "channels": 3,
+    "records": 100003,
+    "data_dir": "/tmp/solo-check-final/data",
+    "storage_bytes": 3294782,
+    "storage_mib": 3.142,
+    "allocated_blocks_bytes": 3305472,
+    "volume_total_bytes": 499694788608,
+    "volume_free_bytes": 168012619776
+  },
+  "monitor": {
+    "peak_total_bytes": 31733510,
+    "peak_trace_bytes": 19149923,
+    "peak_rss_bytes": 56590336,
+    "phase_peak_total_bytes": 19161205,
+    "phase_peak_trace_bytes": 19149923,
+    "phase_peak_rss_bytes": 44392448,
+    "samples": [
+      {
+        "t": 0.34,
+        "total_bytes": 76,
+        "trace_bytes": 0,
+        "rss_bytes": 25460736
+      },
+      {
+        "t": 0.85,
+        "total_bytes": 15866870,
+        "trace_bytes": 15866423,
+        "rss_bytes": 25071616
+      },
+      {
+        "t": 1.36,
+        "total_bytes": 15866870,
+        "trace_bytes": 15866423,
+        "rss_bytes": 25067520
+      },
+      {
+        "t": 1.86,
+        "total_bytes": 31733510,
+        "trace_bytes": 15866423,
+        "rss_bytes": 40808448
+      },
+      {
+        "t": 2.38,
+        "total_bytes": 31466667,
+        "trace_bytes": 15866423,
+        "rss_bytes": 40812544
+      },
+      {
+        "t": 2.89,
+        "total_bytes": 15866870,
+        "trace_bytes": 15866423,
+        "rss_bytes": 56586240
+      },
+      {
+        "t": 3.41,
+        "total_bytes": 15866870,
+        "trace_bytes": 15866423,
+        "rss_bytes": 56586240
+      },
+      {
+        "t": 3.93,
+        "total_bytes": 15867082,
+        "trace_bytes": 15866423,
+        "rss_bytes": 56590336
+      },
+      {
+        "t": 4.43,
+        "total_bytes": 15877322,
+        "trace_bytes": 15866423,
+        "rss_bytes": 41041920
+      },
+      {
+        "t": 4.93,
+        "total_bytes": 15877705,
+        "trace_bytes": 15866423,
+        "rss_bytes": 42786816
+      },
+      {
+        "t": 5.47,
+        "total_bytes": 3294782,
+        "trace_bytes": 3283500,
+        "rss_bytes": 44380160
+      },
+      {
+        "t": 5.97,
+        "total_bytes": 3294782,
+        "trace_bytes": 3283500,
+        "rss_bytes": 44380160
+      },
+      {
+        "t": 6.47,
+        "total_bytes": 3294782,
+        "trace_bytes": 3283500,
+        "rss_bytes": 44380160
+      },
+      {
+        "t": 6.99,
+        "total_bytes": 3294782,
+        "trace_bytes": 3283500,
+        "rss_bytes": 44380160
+      }
+    ]
+  },
+  "erase": {
+    "channel": "trace",
+    "path": "2.9",
+    "records_scanned": 100000,
+    "records_changed": 1,
+    "bytes_before": 15866423,
+    "bytes_after": 3283500,
+    "coexist_peak_estimate": 19149923,
+    "storage_bytes": 3283500,
+    "package_id": "PKG-92C9D24285724266"
+  },
+  "thresholds_mib": {
+    "peak_volume": 24,
+    "after_close": 5,
+    "rss": 80,
+    "decompress_cap": 16
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "id": "SUS7",
+  "name": "原流读完旧版：drained stream is the pre-erase corpus (含 2.9)",
+  "pass": true,
+  "detail": "magic=b'SOLOARC1' region_sha=ac6cb73f51db corpus_sha=ac6cb73f51db",
+  "elapsed_s": 5.4
+}

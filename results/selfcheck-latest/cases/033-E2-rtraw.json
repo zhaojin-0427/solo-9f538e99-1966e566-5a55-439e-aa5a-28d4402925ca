@@ -1,0 +1,7 @@
+{
+  "id": "E2-rtraw",
+  "name": "empty-DB round-trip identical (raw stream into empty DB)",
+  "pass": true,
+  "detail": "status=200 out=15866413 expected_sha=ac6cb73f51db",
+  "elapsed_s": 1.88
+}

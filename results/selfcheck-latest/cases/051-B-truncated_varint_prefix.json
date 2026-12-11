@@ -1,0 +1,7 @@
+{
+  "id": "B-truncated_varint_prefix",
+  "name": "bad sample truncated_varint_prefix -> 422 truncated",
+  "pass": true,
+  "detail": "status=422 reason=truncated body={\"ok\":false,\"error\":{\"code\":\"truncated\",\"reason\":\"truncated\",\"message\":\"截断：varint 长度前缀在读取完成前结束\",\"offset\":1},\"reason\":\"truncated\",\"code\":\"truncated\",\"detail\":\"截断：varint 长度前缀在读取完成前结束\",\"message\":\"截断：varint 长度前缀在读取完成前结束\",\"pid\":1118}",
+  "elapsed_s": 3.96
+}

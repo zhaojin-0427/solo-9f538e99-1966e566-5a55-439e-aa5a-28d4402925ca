@@ -1,0 +1,7 @@
+{
+  "id": "T04",
+  "name": "raw export byte-identical to imported varint stream",
+  "pass": true,
+  "detail": "status=200 len=15866413 expected=15866413",
+  "elapsed_s": 0.84
+}

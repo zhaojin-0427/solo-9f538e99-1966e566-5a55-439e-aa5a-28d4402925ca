@@ -1,0 +1,7 @@
+{
+  "id": "S02",
+  "name": "status exposes PID / RSS / 卷占",
+  "pass": true,
+  "detail": "{\"pid\": 1118, \"rss_mib\": 24.3, \"rss_peak_mib\": 24.3, \"storage_bytes\": 76, \"storage_mib\": 0.0, \"channels\": 0, \"records\": 0}",
+  "elapsed_s": 0.35
+}

@@ -1,0 +1,7 @@
+{
+  "id": "RES03",
+  "name": "scenario volume phase peak <= 24 MiB (sampled trace footprint)",
+  "pass": true,
+  "detail": "phase_peak_trace=18.26 MiB phase_peak_total=18.27",
+  "elapsed_s": 7.0
+}

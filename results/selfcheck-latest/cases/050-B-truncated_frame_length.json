@@ -1,0 +1,7 @@
+{
+  "id": "B-truncated_frame_length",
+  "name": "bad sample truncated_frame_length -> 422 truncated",
+  "pass": true,
+  "detail": "status=422 reason=truncated body={\"ok\":false,\"error\":{\"code\":\"truncated\",\"reason\":\"truncated\",\"message\":\"截断：第 0 条记录声明长度 100 字节，但流中只剩 2 字节（越出流末尾）\",\"record_index\":0,\"offset\":0,\"declared_length\":100,\"available\":2},\"reason\":\"truncated\",\"code\":\"truncated\",\"detail\":\"截断：第 0 条记录声明",
+  "elapsed_s": 3.96
+}

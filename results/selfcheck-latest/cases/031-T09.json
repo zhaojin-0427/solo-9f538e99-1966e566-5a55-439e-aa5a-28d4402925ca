@@ -1,0 +1,7 @@
+{
+  "id": "T09",
+  "name": "channel usage reports package bytes + PID",
+  "pass": true,
+  "detail": "{\"ok\": true, \"channel\": \"trace\", \"pid\": 1118, \"process_rss_bytes\": 25071616, \"process_rss_peak_bytes\": 41385984, \"record_count\": 100000, \"data_dir\": \"/tmp/solo-check-final/data\", \"storage_bytes\": 15866870, \"storage_mib\": 15.132, \"allocated_blocks_bytes\": 15872000, \"volume_total_bytes\": 499694788608,",
+  "elapsed_s": 1.39
+}

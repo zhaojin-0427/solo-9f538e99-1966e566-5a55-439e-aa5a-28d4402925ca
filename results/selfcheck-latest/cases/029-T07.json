@@ -1,0 +1,7 @@
+{
+  "id": "T07",
+  "name": "old export contains exact 12MiB high-entropy 2.9",
+  "pass": true,
+  "detail": "found=12582912",
+  "elapsed_s": 0.99
+}

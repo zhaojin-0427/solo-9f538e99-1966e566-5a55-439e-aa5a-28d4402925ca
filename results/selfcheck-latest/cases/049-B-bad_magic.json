@@ -1,0 +1,7 @@
+{
+  "id": "B-bad_magic",
+  "name": "bad sample bad_magic -> 422 bad_magic",
+  "pass": true,
+  "detail": "status=422 reason=bad_magic body={\"ok\":false,\"error\":{\"code\":\"bad_magic\",\"reason\":\"bad_magic\",\"message\":\"魔数校验错：期望 b'SOLOARC1'（8 字节），实际开头为 b'BADMAGIC'\",\"expected_magic\":\"534f4c4f41524331\",\"actual_prefix\":\"4241444d41474943\"},\"reason\":\"bad_magic\",\"code\":\"bad_magic\",\"detail\":\"",
+  "elapsed_s": 3.96
+}

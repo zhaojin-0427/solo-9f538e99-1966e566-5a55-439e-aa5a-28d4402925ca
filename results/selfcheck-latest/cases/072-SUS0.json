@@ -1,0 +1,7 @@
+{
+  "id": "SUS0",
+  "name": "suspended export started with full package length",
+  "pass": true,
+  "detail": "status=200 cl=15866423 first=65536",
+  "elapsed_s": 4.11
+}

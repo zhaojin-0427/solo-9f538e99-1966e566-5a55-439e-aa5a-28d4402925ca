@@ -1,0 +1,7 @@
+{
+  "id": "S03",
+  "name": "status PID matches spawned process",
+  "pass": true,
+  "detail": "status pid=1118 proc pid=1118",
+  "elapsed_s": 0.35
+}

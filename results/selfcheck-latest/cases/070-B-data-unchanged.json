@@ -1,0 +1,7 @@
+{
+  "id": "B-data-unchanged",
+  "name": "trace export hash + count unchanged after bad samples",
+  "pass": true,
+  "detail": "sha same=True count=100000",
+  "elapsed_s": 4.11
+}

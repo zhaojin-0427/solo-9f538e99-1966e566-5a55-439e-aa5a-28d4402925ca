@@ -1,0 +1,7 @@
+{
+  "id": "B-depth_exceeded_17",
+  "name": "bad sample depth_exceeded_17 -> 422 depth_exceeded",
+  "pass": true,
+  "detail": "status=422 reason=depth_exceeded body={\"ok\":false,\"error\":{\"code\":\"depth_exceeded\",\"reason\":\"depth_exceeded\",\"message\":\"嵌套超过 16 层：沿已登记子消息路径到达第 17 层\",\"offset\":35,\"record_index\":0,\"path\":\"1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1\",\"depth\":17,\"max_depth\":16},\"reason\":\"depth_exceeded\",\"cod",
+  "elapsed_s": 4.05
+}

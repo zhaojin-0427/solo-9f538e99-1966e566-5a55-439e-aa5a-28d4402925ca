@@ -1,0 +1,7 @@
+{
+  "id": "RES05",
+  "name": "whole private data dir at rest reasonably small (<= 8 MiB)",
+  "pass": true,
+  "detail": "data_dir=3.14 MiB",
+  "elapsed_s": 7.0
+}

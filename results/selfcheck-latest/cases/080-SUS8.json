@@ -1,0 +1,7 @@
+{
+  "id": "SUS8",
+  "name": "old version stream still carries exact 2.9 blob",
+  "pass": true,
+  "detail": "frames=100000 blob=12582912",
+  "elapsed_s": 5.47
+}

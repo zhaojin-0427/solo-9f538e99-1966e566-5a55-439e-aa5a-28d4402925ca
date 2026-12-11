@@ -1,0 +1,7 @@
+{
+  "id": "B-depth16",
+  "name": "16 nesting levels accepted",
+  "pass": true,
+  "detail": "status=200 b'{\"ok\":true,\"channel\":\"badlab\",\"records_imported\":1,\"frames\":1,\"package_existed\":false,\"storage_bytes\":46,\"package_id\":\"PKG-CF421BDCFD0A4395\",\"compressed_input\":false,\"pid\":1118}'",
+  "elapsed_s": 4.06
+}

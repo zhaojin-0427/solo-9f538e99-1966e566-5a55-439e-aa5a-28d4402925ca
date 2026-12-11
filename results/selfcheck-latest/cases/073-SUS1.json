@@ -1,0 +1,7 @@
+{
+  "id": "SUS1",
+  "name": "补登 field 2 as message while export suspended",
+  "pass": true,
+  "detail": "status=200 b'{\"ok\":true,\"channel\":\"trace\",\"added\":[\"2\"],\"unchanged\":[],\"paths\":[\"1\",\"2\"],\"schema\":[{\"number\":1,\"path\":\"1\",\"name\":\"id\",\"type\":\"int\",\"type_cn\":\"\\xe6\\x95\\xb4\\xe5\\x9e\\x8b\"},{\"number\":2,\"path\":\"2\",\"name\":\"trace\",\"type\":\"'",
+  "elapsed_s": 4.51
+}

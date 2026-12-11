@@ -1,0 +1,7 @@
+{
+  "id": "B-file-unchanged",
+  "name": "trace archive file bytes unchanged",
+  "pass": true,
+  "detail": "before=15866423 after=15866423",
+  "elapsed_s": 4.11
+}

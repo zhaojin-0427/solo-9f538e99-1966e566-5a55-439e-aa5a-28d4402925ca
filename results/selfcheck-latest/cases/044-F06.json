@@ -1,0 +1,7 @@
+{
+  "id": "F06",
+  "name": "duplicate scalar takes LAST value (9 -> record 0)",
+  "pass": true,
+  "detail": "{\"ok\": true, \"channel\": \"lastv\", \"path\": \"1\", \"type\": \"int\", \"op\": \"eq\", \"value\": \"9\", \"limit\": 100, \"count\": 1, \"truncated\": false, \"matches\": [{\"index\": 0, \"value\": 9}], \"pid\": 1118, \"storage_bytes\": 18}",
+  "elapsed_s": 3.94
+}

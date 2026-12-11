@@ -1,0 +1,7 @@
+{
+  "id": "B-varint_overflow_frame",
+  "name": "bad sample varint_overflow_frame -> 422 varint_overflow",
+  "pass": true,
+  "detail": "status=422 reason=varint_overflow body={\"ok\":false,\"error\":{\"code\":\"varint_overflow\",\"reason\":\"varint_overflow\",\"message\":\"超 64 位 varint：第 10 字节仍带续位（需要第 11 字节）\",\"offset\":9},\"reason\":\"varint_overflow\",\"code\":\"varint_overflow\",\"detail\":\"超 64 位 varint：第 10 字节仍带续位（需要第 11 字节）\",\"messa",
+  "elapsed_s": 4.03
+}

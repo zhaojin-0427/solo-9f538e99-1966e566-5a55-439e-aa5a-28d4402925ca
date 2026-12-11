@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local runtime data (the Compose volume is managed by Docker)
+/data/
+/.data/
+
+# OS / editor
+.DS_Store
+*.swp

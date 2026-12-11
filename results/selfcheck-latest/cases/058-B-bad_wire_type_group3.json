@@ -1,0 +1,7 @@
+{
+  "id": "B-bad_wire_type_group3",
+  "name": "bad sample bad_wire_type_group3 -> 422 bad_wire_type",
+  "pass": true,
+  "detail": "status=422 reason=bad_wire_type body={\"ok\":false,\"error\":{\"code\":\"bad_wire_type\",\"reason\":\"bad_wire_type\",\"message\":\"非法线型：字段 1 的 wire type=3，只允许 0(varint)/1(fixed64)/2(length-delimited)/5(fixed32)\",\"offset\":1,\"record_index\":0,\"field_number\":1,\"wire_type\":3},\"reason\":\"bad_wire_",
+  "elapsed_s": 4.04
+}

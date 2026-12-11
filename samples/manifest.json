@@ -1,0 +1,501 @@
+{
+  "format": "solo-arc/1",
+  "magic": "SOLOARC1",
+  "corpus": {
+    "records": 100000,
+    "special_index": 77777,
+    "blob_size": 12582912,
+    "blob_sha256": "7e81bfb5d89830c44013cd921e9d06a31b1b35e812de7076aeaa9965b67f04d1",
+    "stream_bytes": 15866413,
+    "unknown_field": 9999,
+    "big_path": "2.9"
+  },
+  "entropy_bits_per_byte_sampled": 7.9998,
+  "blob_zlib_ratio_first_4mib": 1.0003,
+  "limits": {
+    "blob_sample_max_mib": 16,
+    "max_nesting_depth": 16,
+    "max_varint_bytes": 10,
+    "valid_wire_types": [
+      0,
+      1,
+      2,
+      5
+    ]
+  },
+  "artifacts": {
+    "corpus_raw": {
+      "file": "/workspace/samples/corpus-100000.bin",
+      "bytes": 15866413,
+      "sha256": "ac6cb73f51dba8f9088ba3e92bb01619fd8815f47c5ca44ce0f8e54d634f9e6e"
+    },
+    "corpus_package": {
+      "file": "/workspace/samples/corpus-100000.arc",
+      "bytes": 15866423,
+      "sha256": "a5042b2286ab069da2a493b335a9251a4275828bdf3d57ad31dd47f5c8a28e7b"
+    },
+    "blob_2_9": {
+      "file": "/workspace/samples/blob-2.9.bin",
+      "bytes": 12582912,
+      "sha256": "7e81bfb5d89830c44013cd921e9d06a31b1b35e812de7076aeaa9965b67f04d1"
+    }
+  },
+  "bad_cases": [
+    {
+      "name": "bad_magic",
+      "file": "bad/bad_magic.bin",
+      "bytes": 13,
+      "sha256": "6b507936c7e96fb6662954f943d31410750ce6d69b899859bc95194e2090e4e2",
+      "expect_status": 422,
+      "expect_reason": "bad_magic",
+      "expect_keyword": "魔数",
+      "channel": "trace",
+      "format": "package",
+      "schema": null,
+      "note": "魔数校验错"
+    },
+    {
+      "name": "truncated_frame_length",
+      "file": "bad/truncated_frame_length.bin",
+      "bytes": 3,
+      "sha256": "9ef811d55901da5448678ecb3a6a4b5ca25cfd11950d3a3809650cb97ddccf8b",
+      "expect_status": 422,
+      "expect_reason": "truncated",
+      "expect_keyword": "截断",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "声明帧长超出剩余字节"
+    },
+    {
+      "name": "truncated_varint_prefix",
+      "file": "bad/truncated_varint_prefix.bin",
+      "bytes": 1,
+      "sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+      "expect_status": 422,
+      "expect_reason": "truncated",
+      "expect_keyword": "截断",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "varint 长度前缀在 EOF 处未结束"
+    },
+    {
+      "name": "trailing_bytes",
+      "file": "bad/trailing_bytes.bin",
+      "bytes": 19,
+      "sha256": "d241d35d6dcd7b03b60bf2156f7575a33309eb6cfe2a289959b497a22ccdb258",
+      "expect_status": 422,
+      "expect_reason": "trailing_bytes",
+      "expect_keyword": "余尾",
+      "channel": "trace",
+      "format": "package",
+      "schema": null,
+      "note": "声明区域之后存在多余字节"
+    },
+    {
+      "name": "decompression_limit",
+      "file": "bad/decompression_limit.bin",
+      "bytes": 130479,
+      "sha256": "a42d6999a077aba0751bc70f1750aab6a819c633e11c13ce2786ba6aadf52966",
+      "expect_status": 422,
+      "expect_reason": "decompression_limit",
+      "expect_keyword": "解压超限",
+      "channel": "trace",
+      "format": "package",
+      "schema": null,
+      "note": "zlib 流解压后约 128 MiB，超过服务端上限"
+    },
+    {
+      "name": "varint_overflow_frame",
+      "file": "bad/varint_overflow_frame.bin",
+      "bytes": 11,
+      "sha256": "15ae0ffce4697a1b4a359ec70d4b24ccfe04c05992e500ec6812cc9e9fc6e0cd",
+      "expect_status": 422,
+      "expect_reason": "varint_overflow",
+      "expect_keyword": "64 位",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "帧长 varint 使用 11 字节"
+    },
+    {
+      "name": "varint_overflow_tag",
+      "file": "bad/varint_overflow_tag.bin",
+      "bytes": 12,
+      "sha256": "85b7ced7257afeb9ad02537f1032db73446e6ff1d97692edaa17f953e3a1ee2a",
+      "expect_status": 422,
+      "expect_reason": "varint_overflow",
+      "expect_keyword": "64 位",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "字段标签 varint 超过 64 位"
+    },
+    {
+      "name": "bad_field_number_zero",
+      "file": "bad/bad_field_number_zero.bin",
+      "bytes": 2,
+      "sha256": "47dc540c94ceb704a23875c11273e16bb0b8a87aed84de911f2133568115f254",
+      "expect_status": 422,
+      "expect_reason": "bad_field_number",
+      "expect_keyword": "字段号",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "tag 解码出字段号 0"
+    },
+    {
+      "name": "bad_field_number_too_large",
+      "file": "bad/bad_field_number_too_large.bin",
+      "bytes": 7,
+      "sha256": "ffa0d87b47a49e5a8276d8a92447ea80db435cc8c4d03101787dd2c3cbbd2687",
+      "expect_status": 422,
+      "expect_reason": "bad_field_number",
+      "expect_keyword": "字段号",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "字段号 2^29 超出上限"
+    },
+    {
+      "name": "bad_wire_type_group3",
+      "file": "bad/bad_wire_type_group3.bin",
+      "bytes": 2,
+      "sha256": "57bfd1cb0adda3d94315053fda723f2028320faa8338225d99f629e3d46d43a9",
+      "expect_status": 422,
+      "expect_reason": "bad_wire_type",
+      "expect_keyword": "线型",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "wire type 3（group）已废弃且被禁止"
+    },
+    {
+      "name": "bad_wire_type_6",
+      "file": "bad/bad_wire_type_6.bin",
+      "bytes": 2,
+      "sha256": "653b3bb3e18ef84d5b1e8ff9884aecf1950c7a1c98715411c22b987663b86dda",
+      "expect_status": 422,
+      "expect_reason": "bad_wire_type",
+      "expect_keyword": "线型",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "wire type 6 未定义"
+    },
+    {
+      "name": "wire_type_mismatch_int",
+      "file": "bad/wire_type_mismatch_int.bin",
+      "bytes": 4,
+      "sha256": "433e5a58f750db4e37d493eb5c179e42d59026aca30c9584139566e5a103a339",
+      "expect_status": 422,
+      "expect_reason": "wire_type_mismatch",
+      "expect_keyword": "失配",
+      "channel": "trace",
+      "format": "auto",
+      "schema": [
+        {
+          "number": 1,
+          "name": "id",
+          "type": "int"
+        }
+      ],
+      "note": "已登记 int(wire0) 却收到 wire2"
+    },
+    {
+      "name": "out_of_parent_bounds",
+      "file": "bad/out_of_parent_bounds.bin",
+      "bytes": 5,
+      "sha256": "1e86a72afd1a4f6b279548c1884c302893247926163f876672bf82e8d7919a93",
+      "expect_status": 422,
+      "expect_reason": "out_of_parent_bounds",
+      "expect_keyword": "父界",
+      "channel": "trace",
+      "format": "auto",
+      "schema": null,
+      "note": "长度声明 50 但父消息只给 2 字节"
+    },
+    {
+      "name": "depth_exceeded_17",
+      "file": "bad/depth_exceeded_17.bin",
+      "bytes": 38,
+      "sha256": "a4cb4b7b2dff8510f0a30e3aa80766006d1f4c3dc5d40f0321f32e4a358b1e13",
+      "expect_status": 422,
+      "expect_reason": "depth_exceeded",
+      "expect_keyword": "16 层",
+      "channel": "badlab",
+      "format": "auto",
+      "schema": [
+        {
+          "number": 1,
+          "name": "deep",
+          "type": "message",
+          "fields": [
+            {
+              "number": 1,
+              "name": "d0",
+              "type": "message",
+              "fields": [
+                {
+                  "number": 1,
+                  "name": "d1",
+                  "type": "message",
+                  "fields": [
+                    {
+                      "number": 1,
+                      "name": "d2",
+                      "type": "message",
+                      "fields": [
+                        {
+                          "number": 1,
+                          "name": "d3",
+                          "type": "message",
+                          "fields": [
+                            {
+                              "number": 1,
+                              "name": "d4",
+                              "type": "message",
+                              "fields": [
+                                {
+                                  "number": 1,
+                                  "name": "d5",
+                                  "type": "message",
+                                  "fields": [
+                                    {
+                                      "number": 1,
+                                      "name": "d6",
+                                      "type": "message",
+                                      "fields": [
+                                        {
+                                          "number": 1,
+                                          "name": "d7",
+                                          "type": "message",
+                                          "fields": [
+                                            {
+                                              "number": 1,
+                                              "name": "d8",
+                                              "type": "message",
+                                              "fields": [
+                                                {
+                                                  "number": 1,
+                                                  "name": "d9",
+                                                  "type": "message",
+                                                  "fields": [
+                                                    {
+                                                      "number": 1,
+                                                      "name": "d10",
+                                                      "type": "message",
+                                                      "fields": [
+                                                        {
+                                                          "number": 1,
+                                                          "name": "d11",
+                                                          "type": "message",
+                                                          "fields": [
+                                                            {
+                                                              "number": 1,
+                                                              "name": "d12",
+                                                              "type": "message",
+                                                              "fields": [
+                                                                {
+                                                                  "number": 1,
+                                                                  "name": "d13",
+                                                                  "type": "message",
+                                                                  "fields": [
+                                                                    {
+                                                                      "number": 1,
+                                                                      "name": "d14",
+                                                                      "type": "message",
+                                                                      "fields": [
+                                                                        {
+                                                                          "number": 1,
+                                                                          "name": "d15",
+                                                                          "type": "message",
+                                                                          "fields": [
+                                                                            {
+                                                                              "number": 9,
+                                                                              "name": "leaf",
+                                                                              "type": "bytes"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "17 层已登记子消息嵌套，超过 16 层上限"
+    },
+    {
+      "name": "bad_utf8",
+      "file": "bad/bad_utf8.bin",
+      "bytes": 5,
+      "sha256": "c0de6508ce38672b5046c875ff377ca04d8d38b06585bbee9c974000e475832a",
+      "expect_status": 422,
+      "expect_reason": "bad_utf8",
+      "expect_keyword": "UTF-8",
+      "channel": "badlab",
+      "format": "auto",
+      "schema": [
+        {
+          "number": 3,
+          "name": "note",
+          "type": "string"
+        }
+      ],
+      "note": "登记为 string 的字段含非法 UTF-8"
+    }
+  ],
+  "depth_ok_16": {
+    "file": "bad/depth_ok_16.bin",
+    "bytes": 36,
+    "schema": [
+      {
+        "number": 1,
+        "name": "deep",
+        "type": "message",
+        "fields": [
+          {
+            "number": 1,
+            "name": "d0",
+            "type": "message",
+            "fields": [
+              {
+                "number": 1,
+                "name": "d1",
+                "type": "message",
+                "fields": [
+                  {
+                    "number": 1,
+                    "name": "d2",
+                    "type": "message",
+                    "fields": [
+                      {
+                        "number": 1,
+                        "name": "d3",
+                        "type": "message",
+                        "fields": [
+                          {
+                            "number": 1,
+                            "name": "d4",
+                            "type": "message",
+                            "fields": [
+                              {
+                                "number": 1,
+                                "name": "d5",
+                                "type": "message",
+                                "fields": [
+                                  {
+                                    "number": 1,
+                                    "name": "d6",
+                                    "type": "message",
+                                    "fields": [
+                                      {
+                                        "number": 1,
+                                        "name": "d7",
+                                        "type": "message",
+                                        "fields": [
+                                          {
+                                            "number": 1,
+                                            "name": "d8",
+                                            "type": "message",
+                                            "fields": [
+                                              {
+                                                "number": 1,
+                                                "name": "d9",
+                                                "type": "message",
+                                                "fields": [
+                                                  {
+                                                    "number": 1,
+                                                    "name": "d10",
+                                                    "type": "message",
+                                                    "fields": [
+                                                      {
+                                                        "number": 1,
+                                                        "name": "d11",
+                                                        "type": "message",
+                                                        "fields": [
+                                                          {
+                                                            "number": 1,
+                                                            "name": "d12",
+                                                            "type": "message",
+                                                            "fields": [
+                                                              {
+                                                                "number": 1,
+                                                                "name": "d13",
+                                                                "type": "message",
+                                                                "fields": [
+                                                                  {
+                                                                    "number": 1,
+                                                                    "name": "d14",
+                                                                    "type": "message",
+                                                                    "fields": [
+                                                                      {
+                                                                        "number": 9,
+                                                                        "name": "leaf",
+                                                                        "type": "bytes"
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "expect_status": 200
+  }
+}

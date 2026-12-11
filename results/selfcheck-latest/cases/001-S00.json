@@ -1,0 +1,7 @@
+{
+  "id": "S00",
+  "name": "12MiB 2.9 样本为高熵（Shannon>7.99 bit/byte）",
+  "pass": true,
+  "detail": "entropy=7.9998",
+  "elapsed_s": 0.09
+}

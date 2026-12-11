@@ -1,0 +1,7 @@
+{
+  "id": "RES04",
+  "name": "trace volume after stream close <= 5 MiB",
+  "pass": true,
+  "detail": "trace.arc=3283500 (3.13 MiB)",
+  "elapsed_s": 7.0
+}

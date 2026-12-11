@@ -1,0 +1,7 @@
+{
+  "id": "B-wire_type_mismatch_int",
+  "name": "bad sample wire_type_mismatch_int -> 422 wire_type_mismatch",
+  "pass": true,
+  "detail": "status=422 reason=wire_type_mismatch body={\"ok\":false,\"error\":{\"code\":\"wire_type_mismatch\",\"reason\":\"wire_type_mismatch\",\"message\":\"线型失配：已登记整型字段 1 应为 wire=0 varint，实际收到 wire=2 length-delimited\",\"offset\":1,\"record_index\":0,\"path\":\"1\",\"expected_wire\":0,\"actual_wire\":2},\"reason\":\"wire",
+  "elapsed_s": 4.04
+}

@@ -1,0 +1,7 @@
+{
+  "id": "RES02",
+  "name": "server RSS current <= 80 MiB",
+  "pass": true,
+  "detail": "rss_now=42.3 MiB",
+  "elapsed_s": 7.0
+}

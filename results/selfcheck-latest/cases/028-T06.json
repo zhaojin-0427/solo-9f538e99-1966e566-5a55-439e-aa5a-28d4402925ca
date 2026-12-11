@@ -1,0 +1,7 @@
+{
+  "id": "T06",
+  "name": "independent parser counts 100000 frames (old export)",
+  "pass": true,
+  "detail": "frames=100000",
+  "elapsed_s": 0.97
+}

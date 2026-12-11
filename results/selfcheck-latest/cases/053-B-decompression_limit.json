@@ -1,0 +1,7 @@
+{
+  "id": "B-decompression_limit",
+  "name": "bad sample decompression_limit -> 422 decompression_limit",
+  "pass": true,
+  "detail": "status=422 reason=decompression_limit body={\"ok\":false,\"error\":{\"code\":\"decompression_limit\",\"reason\":\"decompression_limit\",\"message\":\"解压超限：解压后数据超过上限 16777216 字节（约 16 MiB），已拒绝该流\",\"limit_bytes\":16777216},\"reason\":\"decompression_limit\",\"code\":\"decompression_limit\",\"detail\":\"解压超限：解压后数据",
+  "elapsed_s": 4.03
+}

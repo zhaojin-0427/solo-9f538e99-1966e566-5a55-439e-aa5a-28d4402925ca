@@ -1,0 +1,7 @@
+{
+  "id": "SUS6",
+  "name": "original suspended stream drained to declared length",
+  "pass": true,
+  "detail": "got=15866423 cl=15866423",
+  "elapsed_s": 5.37
+}

@@ -1,0 +1,7 @@
+# Solo Archive runtime dependencies.
+#
+# The service is implemented entirely with the Python 3.11 standard library
+# (http.server, zlib, json, ctypes, ...), so there are NO third-party
+# requirements.  This file exists so conventional build/CI tooling that looks
+# for requirements.txt keeps working; `pip install -r requirements.txt` is a
+# no-op.  The Docker image is built FROM python:3.11-slim with no pip installs.

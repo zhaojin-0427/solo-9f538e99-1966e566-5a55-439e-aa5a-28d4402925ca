@@ -1,0 +1,7 @@
+{
+  "id": "T03",
+  "name": "import 100k-record corpus with unknowns + 12MiB 2.9",
+  "pass": true,
+  "detail": "status=200 dt=0.4s body=b'{\"ok\":true,\"channel\":\"trace\",\"records_imported\":100000,\"frames\":100000,\"package_existed\":false,\"storage_bytes\":15866423,\"package_id\":\"PKG-92C9D24285724266\",\"compressed_input\":false,\"pid\":1118}'",
+  "elapsed_s": 0.78
+}

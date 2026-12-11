@@ -1,0 +1,7 @@
+{
+  "id": "F03",
+  "name": "range filter gt 99990 -> indices 99991..99999",
+  "pass": true,
+  "detail": "[99991, 99992, 99993, 99994, 99995]",
+  "elapsed_s": 3.55
+}

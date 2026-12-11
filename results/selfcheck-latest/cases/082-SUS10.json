@@ -1,0 +1,7 @@
+{
+  "id": "SUS10",
+  "name": "新导无 2.9、留未知项（100k 帧全量校验）",
+  "pass": true,
+  "detail": "status=200 frames=100000 blob_bytes_present=False path2.9=False unknown_bad_i=-1 len=3283490",
+  "elapsed_s": 6.99
+}

@@ -1,0 +1,7 @@
+{
+  "id": "E2-rtpkg",
+  "name": "empty-DB round-trip identical (package into empty DB)",
+  "pass": true,
+  "detail": "status=200 out=15866423 expected_sha=a5042b2286ab",
+  "elapsed_s": 2.44
+}

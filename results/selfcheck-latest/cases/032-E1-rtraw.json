@@ -1,0 +1,7 @@
+{
+  "id": "E1-rtraw",
+  "name": "import raw stream into empty DB",
+  "pass": true,
+  "detail": "status=200 b'{\"ok\":true,\"channel\":\"rtraw\",\"records_imported\":100000,\"frames\":100000,\"package_existed\":false,\"storage_bytes\":15866423,\"package_id\":\"PKG-55F03860B81F4978\",\"compressed_input\":false,\"pid\":1118}'",
+  "elapsed_s": 1.82
+}

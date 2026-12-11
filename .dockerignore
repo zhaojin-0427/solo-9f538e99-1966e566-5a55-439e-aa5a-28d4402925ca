@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+data
+.data
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+results/
+samples/
+/tmp/
+*.log
+.DS_Store

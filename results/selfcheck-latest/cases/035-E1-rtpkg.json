@@ -1,0 +1,7 @@
+{
+  "id": "E1-rtpkg",
+  "name": "import package into empty DB",
+  "pass": true,
+  "detail": "status=200 b'{\"ok\":true,\"channel\":\"rtpkg\",\"records_imported\":100000,\"frames\":100000,\"package_existed\":false,\"storage_bytes\":15866423,\"package_id\":\"PKG-4629B750B0F141F5\",\"compressed_input\":false,\"pid\":1118}'",
+  "elapsed_s": 2.4
+}
